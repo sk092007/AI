@@ -1,0 +1,103 @@
+/* Background setup */
+body {
+  margin: 0;
+  height: 100vh;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #a1ffce, #faffd1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Title at top */
+.header {
+  margin-top: 40px;
+  font-size: 24px;
+  font-weight: bold;
+  color: #333;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Center button + reply */
+.center {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Button styling */
+button {
+  padding: 12px 25px;
+  font-size: 16px;
+  font-weight: 600;
+  color: white;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  margin-bottom: 15px;
+}
+
+button:hover {
+  background: linear-gradient(135deg, #764ba2, #667eea);
+  transform: scale(1.05);
+}
+
+/* Reply text */
+.reply {
+  font-size: 14px;
+  color: #555;
+  font-style: italic;
+}
+
+/* Footer Styling */
+.footer {
+  margin-top: 30px;
+  font-size: 14px;
+  color: #888;
+}
+.footer strong {
+  color: #4b6cb7;
+}
+
+input[type="password"] {
+  width: 80%;
+  padding: 12px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+
+#loginMessage {
+  color: red;
+  margin-top: 10px;
+  font-weight: 500;
+}
+
+.password-group {
+  position: relative;
+  width: 80%;
+  margin: 0 auto 20px;
+}
+
+.password-group input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+
+.toggle {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+}
